@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": "admin",
+      "name": "Administrator",
+      "email": "admin@local",
+      "password": "admin",
+      "role": "admin"
+    },
+    {
+      "id": "mi474zoq",
+      "name": "vansh",
+      "email": "vansh@v",
+      "password": "123456",
+      "role": "employee"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "mi476i9bncsi",
+      "title": "React",
+      "date": "2025-11-24",
+      "assignee": "mi474zoq",
+      "category": "assignment",
+      "desc": "Lear React",
+      "status": "In Progress",
+      "created": 1763447617775
+    }
+  ]
+}
